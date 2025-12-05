@@ -8,6 +8,7 @@ const TodoList = () => {
   const handleAddNewTodo = (e) => {
     e.preventDefault();
     setTodos([...todos, { id: uuidv4(), text: newTodo, done: false }]);
+    console.log(todos);
     setNewTodo("");
   };
   const handleToggleTodo = (todoToToggle) => {
